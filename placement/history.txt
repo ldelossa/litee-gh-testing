@@ -2,11 +2,11 @@ history 01
 history 02
 history 03
 history 04
-history 05
-history 06
-history 07
-history 08
-history 09
+keep A
+change B
+keep C
+range D
+range E
 history 10
 history 11
 history 12
@@ -22,7 +22,7 @@ history 21
 history 22
 history 23
 history 24
-history 25
+keep Z
 history 26
 history 27
 history 28
