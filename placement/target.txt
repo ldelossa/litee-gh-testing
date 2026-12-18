@@ -1,4 +1,4 @@
-target 01
+head only
 target 02
 target 03
 target 04
