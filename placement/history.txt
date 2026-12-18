@@ -1,14 +1,11 @@
-insert one
-insert two
 history 01
 history 02
 history 03
 history 04
 keep A
-replacement B
+change B
 keep C
 range D
-inside range
 range E
 history 10
 history 11
