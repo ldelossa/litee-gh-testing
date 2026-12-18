@@ -1,6 +1,6 @@
-rebase 01
-rebase 02
-rebase 03
+totally different
+replacement
+without old text
 rebase 04
 rebase 05
 rebase 06
