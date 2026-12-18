@@ -30,3 +30,4 @@ target 29
 target 30
 target 31
 target 32
+base only
