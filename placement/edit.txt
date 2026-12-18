@@ -2,9 +2,9 @@ edit 01
 edit 02
 edit 03
 edit 04
-edit 05
-edit 06
-edit 07
+new 05
+new 06
+new 07
 edit 08
 edit 09
 edit 10
@@ -21,8 +21,7 @@ edit 20
 edit 21
 edit 22
 edit 23
-edit 24
-edit 25
+new 24
 edit 26
 edit 27
 edit 28
