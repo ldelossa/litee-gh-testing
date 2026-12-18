@@ -5,9 +5,10 @@ history 02
 history 03
 history 04
 keep A
-change B
+replacement B
 keep C
 range D
+inside range
 range E
 history 10
 history 11
