@@ -3,8 +3,8 @@ rename 02
 rename 03
 rename 04
 rename 05
-rename 06
-rename 07
+renamed 06
+renamed 07
 rename 08
 rename 09
 rename 10
